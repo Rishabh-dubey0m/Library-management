@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+{% extends 'books/base.html' %}
+
+{% block base_html %}
+
+
+    <h1>Notice Board</h1>
+    <div class="p-3 m-3">
+        {% if details != '' %}
+        <div class="accordion" id="accordionExample">
+
+            {% for notice in details %}
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapse{{notice.id}}" aria-expanded="true"
+                        aria-controls="collapse{{notice.id}}">
+                        {{notice.title}}
+                    </button>
+                </h2>
+                <div id="collapse{{notice.id}}" class="accordion-collapse collapse show"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        {{notice.details}}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+
+        </div>
+        {% else %}
+        <h2>No Record Found</h2>
+        {% endif %}
+    </div>
+
+
+{% endblock %}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+{% extends 'books/base.html' %}
+{% load static %}
+
+{% block base_html %}
+
+<!-- carousel for slide images -->
+<!-- img 1 -->
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="{% static 'images/LMS_1.gif' %}" class="d-block w-100" alt="IMG">
+        </div>
+        <!-- img 2 -->
+        <div class="carousel-item">
+            <img src="{% static 'images/LMS_2.jpg' %}" class="d-block w-100" alt="IMG">
+        </div>
+        <!-- img 3 -->
+        <div class="carousel-item">
+            <img src="{% static 'images/LMS_3.jpg' %}" class="d-block w-100" alt="IMG">
+        </div>
+        <!-- img 4 -->
+        <div class="carousel-item">
+            <img src="{% static 'images/LMS_4.jpg' %}" class="d-block w-100" alt="IMG">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+
+
+<!-- cards -->
+<div class="container">
+    <h1 class="p-3 m-3">Rules</h1>
+    <!-- div1 -->
+    <div class="card mb-3">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="{% static 'images/Rule_1.png' %}" class="img-fluid rounded-start" alt="IMG">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">Return books on time</h5>
+                    <p class="card-text">Returning books on time helps ensure everyone has fair access to library
+                        resources. It keeps the system running smoothly, allowing others to borrow and enjoy the
+                        books too. Late returns can result in fees and inconvenience for others waiting for the same
+                        book. Be considerate—return on time!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- div2 -->
+    <div class="card mb-3">
+        <div class="row g-0">
+            <div class="col-md-8 order-sm-2 order-md-1">
+                <div class="card-body">
+                    <h5 class="card-title">No food or drink in the library</h5>
+                    <p class="card-text">Please refrain from bringing food or drinks into the library to maintain a
+                        clean and comfortable space for everyone. Spills and crumbs can damage books and equipment
+                        and may attract pests. Let's all work together to keep our library environment welcoming and
+                        in great condition!</p>
+                </div>
+            </div>
+            <div class="col-md-4  order-sm-1 order-md-2">
+                <img src="{% static 'images/Rule_2.png' %}" class="img-fluid rounded-start" alt="IMG">
+            </div>
+        </div>
+    </div>
+    <!-- div3 -->
+    <div class="card mb-3">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="{% static 'images/Rule_3.png' %}" class="img-fluid rounded-start" alt="IMG">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">Use a quiet voice</h5>
+                    <p class="card-text">Please use a quiet voice in the library to respect others who are reading,
+                        studying, or working. Keeping noise to a minimum helps everyone stay focused and enjoy a
+                        peaceful environment. Let’s work together to create a calm space for all!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- div4 -->
+    <div class="card mb-3">
+        <div class="row g-0">
+            <div class="col-md-8 order-sm-2 order-md-1">
+                <div class="card-body">
+                    <h5 class="card-title">Return books to their proper place</h5>
+                    <p class="card-text">Please return books to their proper place after use to help maintain an
+                        organized and efficient library. When items are left out of place, it makes it harder for
+                        others to find what they need. Let’s all play a part in keeping our library tidy and
+                        accessible!</p>
+                </div>
+            </div>
+            <div class="col-md-4  order-sm-1 order-md-2">
+                <img src="{% static 'images/Rule_4.png' %}" class="img-fluid rounded-start" alt="IMG">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
